@@ -1,0 +1,21 @@
+# Entornos virtuales y cache de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Credenciales y variables de entorno
+.env
+*.env
+*secret*
+*credentials*
+
+# Archivos temporales de Office y sistema
+~$*
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
